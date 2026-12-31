@@ -17,7 +17,7 @@ jobs:
           - samples/server/petstore/typescript-nestjs-server
         node-version:
           - 20
-          - 22
+          - 26
     steps:
       - uses: actions/checkout@v4
 
