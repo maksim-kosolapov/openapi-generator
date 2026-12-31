@@ -74,7 +74,7 @@ public class TypeScriptNestjsServerCodegen extends AbstractTypeScriptClientCodeg
 
     private boolean taggedUnions = false;
 
-    private String nodeVersion = "22.17.0";
+    private String nodeVersion = "26.6.12";
     private String rxJsVersion = "7.8.1";
     private String tsVersion = "5.7.3";
 
